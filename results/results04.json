@@ -1,0 +1,97 @@
+[
+  {
+    "file": "tspec__math__pow_p.1.smt2",
+    "bytes": 19097,
+    "sha256": "ffe65dba523031627ed3078385cfc2af45f8805f30207afc9394b5cd62a5b4e8",
+    "runs": [
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        7.775120000587776
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        7.110730999556836
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        6.671798999377643
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.4.smt2",
+    "bytes": 39369,
+    "sha256": "58e3073981e2347c429bdfe7d05f5a41be138edb74b837e12a45d3f255e3c4a8",
+    "runs": [
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        3.9559250017191516
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        11.912582000149996
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        4.448457000762573
+      ]
+    ]
+  },
+  {
+    "file": "allocator__bit_p.smt2",
+    "bytes": 42802,
+    "sha256": "44b7c7cda6db1b8e0d24fa089ca17b973c2c25263fa92ec4cf9a44f86408b4b2",
+    "runs": [
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        19.96621499893081
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        28.329323999059852
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        19.627503999799956
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2",
+    "bytes": 45325,
+    "sha256": "2a19e0044d1e8ddf6a71b591407be6ab17313b22ccf3bbaf6f86cffba7ac8642",
+    "runs": [
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunknown",
+        14.027990999238682
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunknown",
+        12.290631000723806
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunknown",
+        11.679626999466564
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.7.smt2",
+    "bytes": 52793,
+    "sha256": "d6b3a349e3b75ec1dd928c916d1462c1a728d622b21126d2a953e8effa61f34b",
+    "runs": [
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        23.537294000561815
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        32.388656998591614
+      ],
+      [
+        "unsupported\n; ignoring unsupported logic UFDTNIA line: 12 position: 0\nunsat",
+        26.213217999611516
+      ]
+    ]
+  }
+]

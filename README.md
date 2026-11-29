@@ -58,7 +58,12 @@ A net verification speedup on real Verus workloads has not yet been established.
 
 17 exploratory experiments using Python, Z3 and Verus-generated verification conditions. These are experimental adaptations, not complete reproductions or formally verified implementations. The next step is to develop and evaluate a combined Rust implementation.
 
-The experiment archive is not yet uploaded.
+## Explore
+
+- [Experiments](experiments/) — original Python implementations.
+- [Results](results/) — recorded measurements and reproduction results.
+- [Documentation](docs/experiments.md) — methods and limitations.
+- [Agent handoff](AGENTS.md) — continuing the work in Rust.
 
 ## License
 

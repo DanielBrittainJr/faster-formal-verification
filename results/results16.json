@@ -1,0 +1,21 @@
+{
+  "source": "tspec__math__align_s.5.smt2",
+  "targets": 19,
+  "source_without_final_assertion": "unknown",
+  "rows": [
+    {
+      "lemma": "(req%verismo!tspec.math.align_s.lemam_bit_or_mask_bound. val64@ align64@)",
+      "estimated_cost": 8711.038450389966,
+      "status": "unknown",
+      "validation_ms": 19.659790999867255,
+      "core_size": 0
+    },
+    {
+      "lemma": "(req%verismo!tspec.math.align_s.lemma_bit_and_mod_rel. val64@ align64@)",
+      "estimated_cost": 6219.962399580164,
+      "status": "unknown",
+      "validation_ms": 12.89466900016123,
+      "core_size": 0
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "file": "tspec__math__pow_p.1.smt2",
+    "lemmas": 0,
+    "audit": null,
+    "lookup_ms": 0.017196,
+    "times_ms": [
+      [
+        55.872496,
+        5.585154,
+        5.472403
+      ],
+      [
+        10.121034,
+        9.31935,
+        5.504562
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.4.smt2",
+    "lemmas": 0,
+    "audit": null,
+    "lookup_ms": 0.025308,
+    "times_ms": [
+      [
+        3.610255,
+        4.10417,
+        3.536784
+      ],
+      [
+        3.422112,
+        3.7991,
+        3.538767
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "allocator__bit_p.smt2",
+    "lemmas": 0,
+    "audit": null,
+    "lookup_ms": 0.024657,
+    "times_ms": [
+      [
+        23.626844,
+        18.931944,
+        18.295733
+      ],
+      [
+        18.991624,
+        19.887874,
+        17.653505
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2",
+    "lemmas": 2,
+    "audit": "unsat",
+    "lookup_ms": 0.031488,
+    "times_ms": [
+      [
+        10.687098,
+        10.401218,
+        10.302108
+      ],
+      [
+        10.560217,
+        11.27851,
+        10.693298
+      ]
+    ],
+    "statuses": [
+      [
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      [
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.7.smt2",
+    "lemmas": 1,
+    "audit": "unsat",
+    "lookup_ms": 0.037637,
+    "times_ms": [
+      [
+        21.05814,
+        19.44684,
+        21.459736
+      ],
+      [
+        19.514141,
+        21.190589,
+        22.352682
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.8.smt2",
+    "lemmas": 8,
+    "audit": "unsat",
+    "lookup_ms": 0.050296,
+    "times_ms": [
+      [
+        33.427225,
+        24.581785,
+        25.22925
+      ],
+      [
+        25.577386,
+        25.726199,
+        25.09616
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__align_s.5.smt2",
+    "lemmas": 8,
+    "audit": "unsat",
+    "lookup_ms": 0.051217,
+    "times_ms": [
+      [
+        289.255413,
+        263.635472,
+        269.068817
+      ],
+      [
+        284.565879,
+        266.91604,
+        274.101958
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.9.smt2",
+    "lemmas": 8,
+    "audit": "unsat",
+    "lookup_ms": 0.052479,
+    "times_ms": [
+      [
+        32.132471,
+        30.376945,
+        29.266749
+      ],
+      [
+        30.775946,
+        29.507343,
+        30.766482
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__stream__basic.1.smt2",
+    "lemmas": 0,
+    "audit": null,
+    "lookup_ms": 0.055764,
+    "times_ms": [
+      [
+        11.212941,
+        10.853159,
+        10.795862
+      ],
+      [
+        10.753018,
+        10.982164,
+        10.606748
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__stream__basic.2.smt2",
+    "lemmas": 18,
+    "audit": "unsat",
+    "lookup_ms": 0.069414,
+    "times_ms": [
+      [
+        13.602865,
+        13.536736,
+        13.75805
+      ],
+      [
+        13.994235,
+        13.800274,
+        13.548353
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__integer.2.smt2",
+    "lemmas": 3,
+    "audit": "unsat",
+    "lookup_ms": 0.080191,
+    "times_ms": [
+      [
+        32.108244,
+        31.483092,
+        32.015455
+      ],
+      [
+        31.643675,
+        32.098351,
+        31.645938
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__integer.8.smt2",
+    "lemmas": 18,
+    "audit": "unsat",
+    "lookup_ms": 0.088343,
+    "times_ms": [
+      [
+        116.626766,
+        112.297308,
+        111.975121
+      ],
+      [
+        109.392063,
+        107.482565,
+        113.576868
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__entry_p.3.smt2",
+    "lemmas": 3,
+    "audit": "unsat",
+    "lookup_ms": 0.129396,
+    "times_ms": [
+      [
+        26.648091,
+        24.206718,
+        26.177792
+      ],
+      [
+        25.402552,
+        26.022067,
+        25.24193
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__entry_p.7.smt2",
+    "lemmas": 49,
+    "audit": "unsat",
+    "lookup_ms": 0.170847,
+    "times_ms": [
+      [
+        23.063133,
+        21.791786,
+        21.243429
+      ],
+      [
+        23.37857,
+        21.8936,
+        21.065882
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__entry_p.4.smt2",
+    "lemmas": 49,
+    "audit": "unsat",
+    "lookup_ms": 0.294875,
+    "times_ms": [
+      [
+        145.538282,
+        141.136382,
+        141.860735
+      ],
+      [
+        148.737897,
+        142.468682,
+        138.749584
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__setlib.12.smt2",
+    "lemmas": 2,
+    "audit": "unsat",
+    "lookup_ms": 0.254144,
+    "times_ms": [
+      [
+        19.250654,
+        18.106789,
+        17.77614
+      ],
+      [
+        17.913408,
+        19.114438,
+        17.691041
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "tspec__setlib.11.smt2",
+    "lemmas": 14,
+    "audit": "unsat",
+    "lookup_ms": 0.268044,
+    "times_ms": [
+      [
+        24.627072,
+        25.555774,
+        25.236382
+      ],
+      [
+        26.504594,
+        26.265704,
+        26.789754
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "arch__addr_s__page.1.smt2",
+    "lemmas": 26,
+    "audit": "unsat",
+    "lookup_ms": 0.29209,
+    "times_ms": [
+      [
+        20.340297,
+        19.012074,
+        18.049712
+      ],
+      [
+        19.094949,
+        18.530758,
+        17.766365
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__memmap_p.3.smt2",
+    "lemmas": 30,
+    "audit": "unsat",
+    "lookup_ms": 0.271589,
+    "times_ms": [
+      [
+        21.93998,
+        21.604374,
+        21.464733
+      ],
+      [
+        21.819609,
+        21.692957,
+        21.783044
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__memmap_p.5.smt2",
+    "lemmas": 45,
+    "audit": "unsat",
+    "lookup_ms": 0.315656,
+    "times_ms": [
+      [
+        18.53206,
+        17.684872,
+        17.243246
+      ],
+      [
+        17.180963,
+        17.572584,
+        16.973689
+      ]
+    ],
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ]
+  }
+]

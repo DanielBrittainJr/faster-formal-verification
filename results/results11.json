@@ -1,0 +1,602 @@
+[
+  {
+    "file": "tspec__math__pow_p.1.smt2",
+    "lemmas": 3,
+    "validation": "unsat",
+    "validation_ms": 50.67316200074856,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        10.844758000530419,
+        5.3169389993854566,
+        5.480014999193372
+      ],
+      [
+        6.206391000887379,
+        5.958628000371391,
+        6.111728000178118
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.4.smt2",
+    "lemmas": 8,
+    "validation": "unsat",
+    "validation_ms": 1.8277469989698147,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        3.6990299995522946,
+        3.3956520001083845,
+        3.5367450000194367
+      ],
+      [
+        3.4862789998442167,
+        3.4318159996473696,
+        3.8797420002083527
+      ]
+    ]
+  },
+  {
+    "file": "allocator__bit_p.smt2",
+    "lemmas": 2,
+    "validation": "unsat",
+    "validation_ms": 1.8516319996706443,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        23.40957900014473,
+        19.674105000376585,
+        18.11675600038143
+      ],
+      [
+        18.50548299989896,
+        18.71434699933161,
+        19.13137700103107
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2",
+    "lemmas": 8,
+    "validation": "unsat",
+    "validation_ms": 1.8478269994375296,
+    "statuses": [
+      [
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      [
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    ],
+    "times_ms": [
+      [
+        10.257611000270117,
+        10.876364998694044,
+        10.30312100010633
+      ],
+      [
+        9.654100998886861,
+        9.95159999911266,
+        9.8959669994656
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.7.smt2",
+    "lemmas": 8,
+    "validation": "unsat",
+    "validation_ms": 1.7212260008818703,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        20.768746000612737,
+        18.576779999420978,
+        18.224699000711553
+      ],
+      [
+        19.0776849995018,
+        17.57347700004175,
+        17.410039999958826
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.8.smt2",
+    "lemmas": 8,
+    "validation": "unsat",
+    "validation_ms": 1.8573209999885876,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        30.30957699957071,
+        23.82559699981357,
+        23.467127000913024
+      ],
+      [
+        25.190366000970243,
+        24.403419000009308,
+        23.462909999580006
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__align_s.5.smt2",
+    "lemmas": 8,
+    "validation": "unsat",
+    "validation_ms": 2.0342489988252055,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        279.069731999698,
+        277.2806639986811,
+        262.0997959984379
+      ],
+      [
+        270.85582300060196,
+        285.38521799964656,
+        272.39490400097566
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__bits_p.9.smt2",
+    "lemmas": 8,
+    "validation": "unsat",
+    "validation_ms": 2.2190880008565728,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        31.828367998969043,
+        31.580224000208545,
+        30.271630001152516
+      ],
+      [
+        29.805287000272074,
+        30.54873799919733,
+        30.074612999669625
+      ]
+    ]
+  },
+  {
+    "file": "tspec__stream__basic.1.smt2",
+    "lemmas": 18,
+    "validation": "unsat",
+    "validation_ms": 2.2549109999090433,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        10.930567001196323,
+        10.753178999948432,
+        11.293775000012829
+      ],
+      [
+        11.53760300076101,
+        10.996115999660105,
+        11.168416000145953
+      ]
+    ]
+  },
+  {
+    "file": "tspec__stream__basic.2.smt2",
+    "lemmas": 18,
+    "validation": "unsat",
+    "validation_ms": 2.0341780000308063,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        13.28319599997485,
+        13.85527899947192,
+        13.475064999511233
+      ],
+      [
+        14.451487999394885,
+        13.944924001407344,
+        14.19830600025307
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__integer.2.smt2",
+    "lemmas": 18,
+    "validation": "unsat",
+    "validation_ms": 2.2849070010124706,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        32.22859199922823,
+        56.63914100114198,
+        45.76954699950875
+      ],
+      [
+        36.448085000301944,
+        44.94951900051092,
+        37.69485700104269
+      ]
+    ]
+  },
+  {
+    "file": "tspec__math__integer.8.smt2",
+    "lemmas": 18,
+    "validation": "unsat",
+    "validation_ms": 3.2292609994328814,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        141.85720899877197,
+        119.48249299894087,
+        121.39103200024692
+      ],
+      [
+        126.36658999872452,
+        115.72559699925478,
+        110.27969099995971
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__entry_p.3.smt2",
+    "lemmas": 49,
+    "validation": "unsat",
+    "validation_ms": 2.808617000482627,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        25.74482199997874,
+        31.63343499909388,
+        27.177763999134186
+      ],
+      [
+        25.07880700068199,
+        26.345378000769415,
+        26.715776999481022
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__entry_p.7.smt2",
+    "lemmas": 49,
+    "validation": "unsat",
+    "validation_ms": 2.7924109999730717,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        21.370824999394245,
+        23.92318400052318,
+        24.023275000217836
+      ],
+      [
+        21.89374299996416,
+        24.797031999696628,
+        23.53646199844661
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__entry_p.4.smt2",
+    "lemmas": 49,
+    "validation": "unsat",
+    "validation_ms": 3.4928679997392464,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        145.00743200005672,
+        145.68952099944,
+        143.5361229996488
+      ],
+      [
+        142.0176920000813,
+        142.27861600011238,
+        142.5035560005199
+      ]
+    ]
+  },
+  {
+    "file": "tspec__setlib.12.smt2",
+    "lemmas": 14,
+    "validation": "unsat",
+    "validation_ms": 2.1159810003155144,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        18.965365999974892,
+        19.235723999372567,
+        18.550861001131125
+      ],
+      [
+        18.048212999929092,
+        19.591580999986036,
+        18.014412999036722
+      ]
+    ]
+  },
+  {
+    "file": "tspec__setlib.11.smt2",
+    "lemmas": 14,
+    "validation": "unsat",
+    "validation_ms": 2.1041140007582726,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        26.541645000179415,
+        27.629786000034073,
+        29.066552000585943
+      ],
+      [
+        27.50871299940627,
+        27.02781799962395,
+        29.132110999853467
+      ]
+    ]
+  },
+  {
+    "file": "arch__addr_s__page.1.smt2",
+    "lemmas": 34,
+    "validation": "unsat",
+    "validation_ms": 3.04266000057396,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        19.5584510001936,
+        18.00815199931094,
+        18.067573000735138
+      ],
+      [
+        18.22243600145157,
+        18.40083500064793,
+        18.704252999668824
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__memmap_p.3.smt2",
+    "lemmas": 45,
+    "validation": "unsat",
+    "validation_ms": 2.5293250000686385,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        21.82314700075949,
+        20.817329999772483,
+        22.53688400014653
+      ],
+      [
+        21.020086000135052,
+        21.334148999812896,
+        22.834673000033945
+      ]
+    ]
+  },
+  {
+    "file": "arch__pgtable__memmap_p.5.smt2",
+    "lemmas": 45,
+    "validation": "unsat",
+    "validation_ms": 2.6478039999346947,
+    "statuses": [
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      [
+        "unsat",
+        "unsat",
+        "unsat"
+      ]
+    ],
+    "times_ms": [
+      [
+        18.145079999158042,
+        17.7417710001464,
+        16.917656999794417
+      ],
+      [
+        17.30620399939653,
+        17.168735999803175,
+        19.243757000367623
+      ]
+    ]
+  }
+]

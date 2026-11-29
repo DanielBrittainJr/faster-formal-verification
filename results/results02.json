@@ -1,0 +1,301 @@
+{
+  "requests": 48,
+  "oracle": {
+    "unsat": 32,
+    "sat": 16
+  },
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "z3": "4.13.3.0",
+  "runs": [
+    {
+      "rep": 0,
+      "mode": 2,
+      "ms": 29.571889,
+      "paths": {
+        "full": 32,
+        "exact": 8,
+        "dependency": 8
+      },
+      "counts": {
+        "full_calls": 32,
+        "full": 32,
+        "exact": 8,
+        "dependency": 8
+      }
+    },
+    {
+      "rep": 0,
+      "mode": 1,
+      "ms": 38.149996,
+      "paths": {
+        "full": 40,
+        "exact": 8
+      },
+      "counts": {
+        "full_calls": 40,
+        "full": 40,
+        "exact": 8
+      }
+    },
+    {
+      "rep": 0,
+      "mode": 0,
+      "ms": 47.281427,
+      "paths": {
+        "full": 48
+      },
+      "counts": {
+        "full_calls": 48,
+        "full": 48
+      }
+    },
+    {
+      "rep": 0,
+      "mode": 4,
+      "ms": 21.121003,
+      "paths": {
+        "full": 17,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8,
+        "localized": 7
+      },
+      "counts": {
+        "full_calls": 17,
+        "full": 17,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8,
+        "localized_calls": 7,
+        "localized": 7
+      }
+    },
+    {
+      "rep": 0,
+      "mode": 3,
+      "ms": 25.394108,
+      "paths": {
+        "full": 24,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8
+      },
+      "counts": {
+        "full_calls": 24,
+        "full": 24,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8
+      }
+    },
+    {
+      "rep": 1,
+      "mode": 2,
+      "ms": 28.805754,
+      "paths": {
+        "full": 32,
+        "exact": 8,
+        "dependency": 8
+      },
+      "counts": {
+        "full_calls": 32,
+        "full": 32,
+        "exact": 8,
+        "dependency": 8
+      }
+    },
+    {
+      "rep": 1,
+      "mode": 3,
+      "ms": 26.729902,
+      "paths": {
+        "full": 24,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8
+      },
+      "counts": {
+        "full_calls": 24,
+        "full": 24,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8
+      }
+    },
+    {
+      "rep": 1,
+      "mode": 4,
+      "ms": 20.138754,
+      "paths": {
+        "full": 17,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8,
+        "localized": 7
+      },
+      "counts": {
+        "full_calls": 17,
+        "full": 17,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8,
+        "localized_calls": 7,
+        "localized": 7
+      }
+    },
+    {
+      "rep": 1,
+      "mode": 0,
+      "ms": 45.666815,
+      "paths": {
+        "full": 48
+      },
+      "counts": {
+        "full_calls": 48,
+        "full": 48
+      }
+    },
+    {
+      "rep": 1,
+      "mode": 1,
+      "ms": 39.055715,
+      "paths": {
+        "full": 40,
+        "exact": 8
+      },
+      "counts": {
+        "full_calls": 40,
+        "full": 40,
+        "exact": 8
+      }
+    },
+    {
+      "rep": 2,
+      "mode": 2,
+      "ms": 31.597876,
+      "paths": {
+        "full": 32,
+        "exact": 8,
+        "dependency": 8
+      },
+      "counts": {
+        "full_calls": 32,
+        "full": 32,
+        "exact": 8,
+        "dependency": 8
+      }
+    },
+    {
+      "rep": 2,
+      "mode": 1,
+      "ms": 41.140097,
+      "paths": {
+        "full": 40,
+        "exact": 8
+      },
+      "counts": {
+        "full_calls": 40,
+        "full": 40,
+        "exact": 8
+      }
+    },
+    {
+      "rep": 2,
+      "mode": 3,
+      "ms": 26.593608,
+      "paths": {
+        "full": 24,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8
+      },
+      "counts": {
+        "full_calls": 24,
+        "full": 24,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8
+      }
+    },
+    {
+      "rep": 2,
+      "mode": 4,
+      "ms": 22.826197,
+      "paths": {
+        "full": 17,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8,
+        "localized": 7
+      },
+      "counts": {
+        "full_calls": 17,
+        "full": 17,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8,
+        "localized_calls": 7,
+        "localized": 7
+      }
+    },
+    {
+      "rep": 2,
+      "mode": 0,
+      "ms": 48.043069,
+      "paths": {
+        "full": 48
+      },
+      "counts": {
+        "full_calls": 48,
+        "full": 48
+      }
+    }
+  ],
+  "summary": [
+    {
+      "mode": 0,
+      "median_ms": 47.281427,
+      "paths": {
+        "full": 48
+      }
+    },
+    {
+      "mode": 1,
+      "median_ms": 39.055715,
+      "paths": {
+        "full": 40,
+        "exact": 8
+      }
+    },
+    {
+      "mode": 2,
+      "median_ms": 29.571889,
+      "paths": {
+        "full": 32,
+        "exact": 8,
+        "dependency": 8
+      }
+    },
+    {
+      "mode": 3,
+      "median_ms": 26.593608,
+      "paths": {
+        "full": 24,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8
+      }
+    },
+    {
+      "mode": 4,
+      "median_ms": 21.121003,
+      "paths": {
+        "full": 17,
+        "exact": 8,
+        "dependency": 8,
+        "rename": 8,
+        "localized": 7
+      }
+    }
+  ]
+}

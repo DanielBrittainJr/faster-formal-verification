@@ -1,0 +1,111 @@
+{
+  "proof_events": 101147,
+  "reused_proof_ids": 46358,
+  "frames_observed": 2695,
+  "lemma_result_events": 740,
+  "top": [
+    {
+      "term": "#7759",
+      "term_event": 14577,
+      "cost": 21039.458206286297,
+      "expression_preview": "(or (= (uClip (arith 64) (uintand (arith 64) (I (val64@)) (I (mask@)))) (arith 0)) (not (or (not (or (k!21) (= (align64@) (uClip (arith 64) (uintshl (arith 64) (I (arith 1)) (I (bits@))))))) (not (or (k!22) (= (mask@) (uClip (arith 64) (Sub (align64@) (arith 1)))))) (not (or (k!23) (= (ret2@) (uClip (arith 64) (Add (tmp@) (arith 1)))))) (not (or (k!24) (= (tmp@) (uClip (arith 64) (uintor (arith 64) (I (val64@)) (I (mask@))))))) (not (or (k!25) (not (>= (bits@) (arith 64))))) (not (or (not (= (uClip (arith 64) (Add (val64@) (uClip (arith 64) (Sub (align64@) (uClip (arith 64) (uintand (arith 64) (I (val64@)) (I (mask@)))))))) (ret2@))) (not (= (tmp%4) (tuple%4./tuple%4 (I (mask@)) (I (bits@)) (I (uClip (arith 64) (ret@))) (I (tmp@))))) (%%switch_label%%0))))))"
+    },
+    {
+      "term": "#3916",
+      "term_event": 7320,
+      "cost": 8711.038450389966,
+      "expression_preview": "(req%verismo!tspec.math.align_s.lemam_bit_or_mask_bound. (val64@) (align64@))"
+    },
+    {
+      "term": "#3905",
+      "term_event": 7309,
+      "cost": 6219.962399580164,
+      "expression_preview": "(req%verismo!tspec.math.align_s.lemma_bit_and_mod_rel. (val64@) (align64@))"
+    },
+    {
+      "term": "#72452",
+      "term_event": 144859,
+      "cost": 6091.832717861535,
+      "expression_preview": "(or (= (uClip (arith 64) (Add (%I (tuple%4./tuple%4/3 (%Poly%tuple%4. (Poly%tuple%4. (ret!))))) (arith 1))) (Add (%I (tuple%4./tuple%4/3 (%Poly%tuple%4. (Poly%tuple%4. (ret!))))) (arith 1))) (not (= (uClip (arith 64) (Add (val64@) (uClip (arith 64) (Sub (align64@) (uClip (arith 64) (uintand (arith 64) (I (val64@)) (I (mask@)))))))) (ret2@))) (not (= (tmp%4) (tuple%4./tuple%4 (I (mask@)) (I (bits@)) (I (uClip (arith 64) (ret@))) (I (tmp@))))))"
+    },
+    {
+      "term": "#16086",
+      "term_event": 22485,
+      "cost": 2666.9311249273505,
+      "expression_preview": "(not ?[mk-quant]:k!305)"
+    },
+    {
+      "term": "#69530",
+      "term_event": 144145,
+      "cost": 2485.985141718892,
+      "expression_preview": "(<= (+ (val!) (* (arith (- 1)) (Sub (arith 18446744073709551615) (arith 9223372036854775808)))) (arith 0))"
+    },
+    {
+      "term": "#72355",
+      "term_event": 144811,
+      "cost": 1735.1499924535424,
+      "expression_preview": "(or (= (%I (tuple%4./tuple%4/2 (%Poly%tuple%4. (Poly%tuple%4. (ret!))))) (if (= (nClip (EucMod (val!) (align!))) (arith 0)) (val!) (nClip (Add (val!) (nClip (Sub (align!) (nClip (EucMod (val!) (align!))))))))) (not (= (tmp%4) (tuple%4./tuple%4 (I (mask@)) (I (bits@)) (I (uClip (arith 64) (ret@))) (I (tmp@))))) (not (= (nClip (Add (val!) (nClip (Sub (align!) (nClip (EucMod (val!) (align!))))))) (if (= (nClip (EucMod (val!) (align!))) (arith 0)) (val!) (nClip (Add (val!) (nClip (Sub (align!) (nClip (EucMod (val!) (align!)))))))))))"
+    },
+    {
+      "term": "#72467",
+      "term_event": 144902,
+      "cost": 693.4683520836188,
+      "expression_preview": "(or (= (uClip (arith 64) (uintand (arith 64) (I (uClip (arith 64) (val!))) (I (%I (tuple%4./tuple%4/0 (%Poly%tuple%4. (Poly%tuple%4. (ret!)))))))) (nClip (EucMod (val!) (align!)))) (not (= (uClip (arith 64) (uintand (arith 64) (I (val64@)) (I (mask@)))) (uClip (arith 64) (uintand (arith 64) (I (uClip (arith 64) (val!))) (I (%I (tuple%4./tuple%4/0 (%Poly%tuple%4. (Poly%tuple%4. (ret!)))))))))))"
+    },
+    {
+      "term": "#69489",
+      "term_event": 142028,
+      "cost": 511.3779441582541,
+      "expression_preview": "(not (= (%I (I (align!))) (arith 4611686018427387904)))"
+    },
+    {
+      "term": "#66911",
+      "term_event": 136142,
+      "cost": 507.55360002245163,
+      "expression_preview": "(not (= (%I (I (align!))) (arith 576460752303423488)))"
+    }
+  ],
+  "source": {
+    "file": "tspec__math__align_s.5.smt2",
+    "sha256": "32fe88a5a026d1f0bf61651c214b42264c8265a8bad6ab513f4f15987ce81399",
+    "status": "unsat",
+    "trace_bytes": 18478134,
+    "proof_events": 101147,
+    "lemma_events": 740,
+    "examples": [
+      "[mk-proof] #15912 lemma #15911 #15895",
+      "[mk-proof] #15928 lemma #15915 #15913",
+      "[mk-proof] #15944 lemma #15931 #15929",
+      "[mk-proof] #15960 lemma #15947 #15945",
+      "[mk-proof] #15976 lemma #15963 #15961"
+    ],
+    "proof_kinds": {
+      "true-axiom": 1,
+      "asserted": 143,
+      "rewrite": 12295,
+      "mp": 3549,
+      "refl": 3444,
+      "monotonicity": 14774,
+      "proof-bind": 285,
+      "quant-intro": 173,
+      "trans": 7589,
+      "not-or-elim": 18,
+      "intro-def": 33,
+      "apply-def": 33,
+      "mp~": 112,
+      "nnf-pos": 111,
+      "nnf-neg": 1,
+      "sk": 1,
+      "def-axiom": 32628,
+      "iff-true": 129,
+      "symm": 4224,
+      "quant-inst": 3124,
+      "unit-resolution": 12732,
+      "hypothesis": 405,
+      "lemma": 740,
+      "th-lemma": 941,
+      "trans*": 3658,
+      "commutativity": 4
+    }
+  }
+}

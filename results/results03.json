@@ -1,0 +1,23 @@
+{
+  "status": "unsat",
+  "bytes": 20759,
+  "event_counts": {
+    "[tool-version]": 1,
+    "[mk-app]": 449,
+    "[mk-var]": 23,
+    "[mk-quant]": 49,
+    "[attach-var-names]": 49,
+    "[attach-meaning]": 8,
+    "[mk-proof]": 72,
+    "[attach-enode]": 11,
+    "[inst-discovered]": 6,
+    "[instance]": 7,
+    "[end-of-instance]": 7,
+    "[mk-lambda]": 4,
+    "[begin-check]": 1,
+    "[assign]": 2,
+    "[eq-expl]": 1,
+    "[new-match]": 1,
+    "[eof]": 1
+  }
+}

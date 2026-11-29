@@ -1,0 +1,46 @@
+{
+  "source": "lurking_axiom.smt2",
+  "baseline": [
+    "unsat",
+    3.685859,
+    "(non_empty-append-ax pre post)"
+  ],
+  "core": [
+    "non_empty-append-ax",
+    "pre",
+    "post"
+  ],
+  "variants": [
+    {
+      "assertions": [
+        "non_empty-append-ax",
+        "pre",
+        "post"
+      ],
+      "statuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "median_ms": 0.640696
+    },
+    {
+      "assertions": [
+        "non_empty-def-ax",
+        "non_empty-append-ax",
+        "pre",
+        "post"
+      ],
+      "statuses": [
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      "median_ms": 0.675348
+    }
+  ]
+}

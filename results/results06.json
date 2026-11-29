@@ -1,0 +1,396 @@
+{
+  "rows": [
+    {
+      "file": "tspec__math__pow_p.1.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__math__bits_p.4.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "allocator__bit_p.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2",
+      "baseline": "unknown",
+      "status": "unknown",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__math__bits_p.7.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__math__bits_p.8.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__math__align_s.5.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__math__bits_p.9.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__stream__basic.1.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__stream__basic.2.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__math__integer.2.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__math__integer.8.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "arch__pgtable__entry_p.3.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "arch__pgtable__entry_p.7.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "arch__pgtable__entry_p.4.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__setlib.12.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "tspec__setlib.11.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "arch__addr_s__page.1.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "arch__pgtable__memmap_p.3.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    },
+    {
+      "file": "arch__pgtable__memmap_p.5.smt2",
+      "baseline": "unsat",
+      "status": "unsat",
+      "exact_core_candidates": 0,
+      "hit": null
+    }
+  ],
+  "trials": [],
+  "reductions": [
+    {
+      "file": "tspec__math__pow_p.1.smt2",
+      "original": 116,
+      "retained": 22,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__math__bits_p.4.smt2",
+      "original": 121,
+      "retained": 13,
+      "status": "unsat"
+    },
+    {
+      "file": "allocator__bit_p.smt2",
+      "original": 124,
+      "retained": 35,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__math__bits_p.7.smt2",
+      "original": 145,
+      "retained": 38,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__math__bits_p.8.smt2",
+      "original": 205,
+      "retained": 76,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__math__align_s.5.smt2",
+      "original": 188,
+      "retained": 71,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__math__bits_p.9.smt2",
+      "original": 208,
+      "retained": 78,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__stream__basic.1.smt2",
+      "original": 199,
+      "retained": 34,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__stream__basic.2.smt2",
+      "original": 210,
+      "retained": 53,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__math__integer.2.smt2",
+      "original": 224,
+      "retained": 80,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__math__integer.8.smt2",
+      "original": 201,
+      "retained": 55,
+      "status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__entry_p.3.smt2",
+      "original": 292,
+      "retained": 65,
+      "status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__entry_p.7.smt2",
+      "original": 294,
+      "retained": 78,
+      "status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__entry_p.4.smt2",
+      "original": 314,
+      "retained": 113,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__setlib.12.smt2",
+      "original": 373,
+      "retained": 44,
+      "status": "unsat"
+    },
+    {
+      "file": "tspec__setlib.11.smt2",
+      "original": 391,
+      "retained": 74,
+      "status": "unsat"
+    },
+    {
+      "file": "arch__addr_s__page.1.smt2",
+      "original": 439,
+      "retained": 37,
+      "status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__memmap_p.3.smt2",
+      "original": 412,
+      "retained": 90,
+      "status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__memmap_p.5.smt2",
+      "original": 419,
+      "retained": 33,
+      "status": "unsat"
+    }
+  ],
+  "controlled": [
+    {
+      "file": "tspec__math__pow_p.1.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__math__bits_p.4.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "allocator__bit_p.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__math__bits_p.7.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__math__bits_p.8.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__math__align_s.5.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__math__bits_p.9.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__stream__basic.1.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__stream__basic.2.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__math__integer.2.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__math__integer.8.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__entry_p.3.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__entry_p.7.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__entry_p.4.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__setlib.12.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "tspec__setlib.11.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "arch__addr_s__page.1.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__memmap_p.3.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    },
+    {
+      "file": "arch__pgtable__memmap_p.5.smt2",
+      "environment_changed": true,
+      "subset": true,
+      "reduced_status": "unsat",
+      "target_status": "unsat"
+    }
+  ]
+}

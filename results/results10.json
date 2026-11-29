@@ -1,0 +1,2783 @@
+{
+  "rows": [
+    {
+      "file": "tspec__math__pow_p.1.smt2",
+      "status": "unsat",
+      "events": 0,
+      "resolved": 0,
+      "skipped": 0,
+      "unique": 0
+    },
+    {
+      "file": "tspec__math__bits_p.4.smt2",
+      "status": "unsat",
+      "events": 0,
+      "resolved": 0,
+      "skipped": 0,
+      "unique": 0
+    },
+    {
+      "file": "allocator__bit_p.smt2",
+      "status": "unsat",
+      "events": 6,
+      "resolved": 6,
+      "skipped": 0,
+      "unique": 6
+    },
+    {
+      "file": "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2",
+      "status": "unknown",
+      "events": 8,
+      "resolved": 8,
+      "skipped": 0,
+      "unique": 8
+    },
+    {
+      "file": "tspec__math__bits_p.7.smt2",
+      "status": "unsat",
+      "events": 16,
+      "resolved": 16,
+      "skipped": 0,
+      "unique": 16
+    },
+    {
+      "file": "tspec__math__bits_p.8.smt2",
+      "status": "unsat",
+      "events": 71,
+      "resolved": 71,
+      "skipped": 0,
+      "unique": 71
+    },
+    {
+      "file": "tspec__math__align_s.5.smt2",
+      "status": "unsat",
+      "events": 740,
+      "resolved": 677,
+      "skipped": 63,
+      "unique": 677
+    },
+    {
+      "file": "tspec__math__bits_p.9.smt2",
+      "status": "unsat",
+      "events": 71,
+      "resolved": 71,
+      "skipped": 0,
+      "unique": 71
+    },
+    {
+      "file": "tspec__stream__basic.1.smt2",
+      "status": "unsat",
+      "events": 25,
+      "resolved": 25,
+      "skipped": 0,
+      "unique": 25
+    },
+    {
+      "file": "tspec__stream__basic.2.smt2",
+      "status": "unsat",
+      "events": 36,
+      "resolved": 36,
+      "skipped": 0,
+      "unique": 36
+    },
+    {
+      "file": "tspec__math__integer.2.smt2",
+      "status": "WARNING: (328,801): pattern does not contain all quantified variables.\nunsat",
+      "events": 207,
+      "resolved": 207,
+      "skipped": 0,
+      "unique": 207
+    },
+    {
+      "file": "tspec__math__integer.8.smt2",
+      "status": "WARNING: (305,801): pattern does not contain all quantified variables.\nunsat",
+      "events": 34,
+      "resolved": 33,
+      "skipped": 1,
+      "unique": 33
+    },
+    {
+      "file": "arch__pgtable__entry_p.3.smt2",
+      "status": "unsat",
+      "events": 64,
+      "resolved": 64,
+      "skipped": 0,
+      "unique": 64
+    },
+    {
+      "file": "arch__pgtable__entry_p.7.smt2",
+      "status": "unsat",
+      "events": 57,
+      "resolved": 57,
+      "skipped": 0,
+      "unique": 57
+    },
+    {
+      "file": "arch__pgtable__entry_p.4.smt2",
+      "status": "unsat",
+      "events": 103,
+      "resolved": 103,
+      "skipped": 0,
+      "unique": 103
+    },
+    {
+      "file": "tspec__setlib.12.smt2",
+      "status": "unsat",
+      "events": 20,
+      "resolved": 20,
+      "skipped": 0,
+      "unique": 20
+    },
+    {
+      "file": "tspec__setlib.11.smt2",
+      "status": "unsat",
+      "events": 32,
+      "resolved": 30,
+      "skipped": 2,
+      "unique": 30
+    },
+    {
+      "file": "arch__addr_s__page.1.smt2",
+      "status": "unsat",
+      "events": 0,
+      "resolved": 0,
+      "skipped": 0,
+      "unique": 0
+    },
+    {
+      "file": "arch__pgtable__memmap_p.3.smt2",
+      "status": "unsat",
+      "events": 60,
+      "resolved": 60,
+      "skipped": 0,
+      "unique": 60
+    },
+    {
+      "file": "arch__pgtable__memmap_p.5.smt2",
+      "status": "unsat",
+      "events": 42,
+      "resolved": 42,
+      "skipped": 0,
+      "unique": 42
+    }
+  ],
+  "distinct": 1080,
+  "shared": [
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.pow_s.spec_bit64_is_pow_of_2.)) (fuel_bool_default (fuel%verismo!tspec.math.pow_s.spec_bit64_is_pow_of_2.)))",
+      "files": {
+        "allocator__bit_p.smt2": 1,
+        "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2": 1,
+        "tspec__math__bits_p.7.smt2": 1,
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1,
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 9
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.bits_p.spec_bit64_or_properties.)) (fuel_bool_default (fuel%verismo!tspec.math.bits_p.spec_bit64_or_properties.)))",
+      "files": {
+        "tspec__math__bits_p.7.smt2": 1,
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1,
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1,
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 8
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.bits_p.spec_bit64_not_properties.)) (fuel_bool_default (fuel%verismo!tspec.math.bits_p.spec_bit64_not_properties.)))",
+      "files": {
+        "tspec__math__bits_p.7.smt2": 1,
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1,
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 6
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.pow_s.spec_bit64_is_shl_by_bits.)) (fuel_bool_default (fuel%verismo!tspec.math.pow_s.spec_bit64_is_shl_by_bits.)))",
+      "files": {
+        "allocator__bit_p.smt2": 1,
+        "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2": 1,
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.bits_p.spec_has_bit_set.)) (fuel_bool_default (fuel%verismo!tspec.math.bits_p.spec_has_bit_set.)))",
+      "files": {
+        "tspec__math__bits_p.7.smt2": 1,
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1,
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!std_specs.option.impl&%0.get_Some_0.)) (fuel_bool_default (fuel%vstd!std_specs.option.impl&%0.get_Some_0.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.def_s.PAGE_SIZE.)) (fuel_bool_default (fuel%verismo!arch.addr_s.def_s.PAGE_SIZE.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%3.new2.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%3.new2.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.spec_unused.)) (fuel_bool_default (fuel%verismo!tspec.spec_unused.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%3.new.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%3.new.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%5.as_int.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%5.as_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%2.value.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%2.value.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%2.to_page.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%2.to_page.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%2.new2.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%2.new2.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%2.new.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%2.new.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%5.from_int.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%5.from_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.integer.impl&%0.spec_add.)) (fuel_bool_default (fuel%verismo!tspec.integer.impl&%0.spec_add.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%4.as_int.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%4.as_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%3.value.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%3.value.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%3.to_addr.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%3.to_addr.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%2.to_offset.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%2.to_offset.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%8.first.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%8.first.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%8.offset.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%8.offset.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%8.len.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%8.len.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.impl&%8.spec_value.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.impl&%8.spec_value.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.pow_s.spec_nat_pow2.)) (fuel_bool_default (fuel%verismo!tspec.math.pow_s.spec_nat_pow2.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.pow_s.spec_int_pow2.)) (fuel_bool_default (fuel%verismo!tspec.math.pow_s.spec_int_pow2.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.impl&%4.as_int.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.impl&%4.as_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%1.contains_flag.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%1.contains_flag.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%1.spec_ppn.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%1.spec_ppn.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 5
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!seq.impl&%0.spec_index.)) (fuel_bool_default (fuel%vstd!seq.impl&%0.spec_index.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1,
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 4
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!seq.impl&%0.spec_add.)) (fuel_bool_default (fuel%vstd!seq.impl&%0.spec_add.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1,
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 4
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%4.from_int.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%4.from_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1
+      },
+      "events": 4
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.impl&%6.spec_from_int.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.impl&%6.spec_from_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1
+      },
+      "events": 4
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.impl&%4.from_int.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.impl&%4.from_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1
+      },
+      "events": 4
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!map.impl&%0.spec_index.)) (fuel_bool_default (fuel%vstd!map.impl&%0.spec_index.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 4
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!set.impl&%0.choose.)) (fuel_bool_default (fuel%vstd!set.impl&%0.choose.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1,
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 4
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.bits_p.spec_bit_set.)) (fuel_bool_default (fuel%verismo!tspec.math.bits_p.spec_bit_set.)))",
+      "files": {
+        "tspec__math__bits_p.7.smt2": 1,
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.bits_p.spec_bit64.)) (fuel_bool_default (fuel%verismo!tspec.math.bits_p.spec_bit64.)))",
+      "files": {
+        "tspec__math__bits_p.7.smt2": 1,
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.bits_p.spec_bit_clear.)) (fuel_bool_default (fuel%verismo!tspec.math.bits_p.spec_bit_clear.)))",
+      "files": {
+        "tspec__math__bits_p.7.smt2": 1,
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.bits_p.slow_bit_range_req.)) (fuel_bool_default (fuel%verismo!tspec.math.bits_p.slow_bit_range_req.)))",
+      "files": {
+        "tspec__math__bits_p.7.smt2": 1,
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:0)) (uInv (literal:arith:64) (literal:arith:0))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(has_type (I (literal:arith:0)) (INT))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.entities.memtype.impl&%4.as_int.)) (fuel_bool_default (fuel%verismo!arch.entities.memtype.impl&%4.as_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%0.parent_lvl.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%0.parent_lvl.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.L3_PGSIZE.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.L3_PGSIZE.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.L2_PGSIZE.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.L2_PGSIZE.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.L1_PGSIZE.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.L1_PGSIZE.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.L0_PGSIZE.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.L0_PGSIZE.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%0.spec_pgsize.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%0.spec_pgsize.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.PT_ENTRY_NUM.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.PT_ENTRY_NUM.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%0.spec_table_index.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%0.spec_table_index.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.PT_ENTRY_SIZE.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.PT_ENTRY_SIZE.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%1.spec_addr.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%1.spec_addr.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%1.addr_for_idx.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%1.addr_for_idx.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.nonlinear.abs.)) (fuel_bool_default (fuel%verismo!tspec.math.nonlinear.abs.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.entities.memtype.impl&%6.spec_from_int.)) (fuel_bool_default (fuel%verismo!arch.entities.memtype.impl&%6.spec_from_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.entities.memtype.impl&%4.from_int.)) (fuel_bool_default (fuel%verismo!arch.entities.memtype.impl&%4.from_int.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.PT_ENTRY_NUM_BIT.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.PT_ENTRY_NUM_BIT.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.def.PT_ENTRY_IDX_MASK.)) (fuel_bool_default (fuel%verismo!arch.pgtable.def.PT_ENTRY_IDX_MASK.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%0.spec_offset.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%0.spec_offset.)))",
+      "files": {
+        "arch__pgtable__entry_p.3.smt2": 1,
+        "arch__pgtable__entry_p.7.smt2": 1,
+        "arch__pgtable__entry_p.4.smt2": 1
+      },
+      "events": 3
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.align_s.spec_align_down.)) (fuel_bool_default (fuel%verismo!tspec.math.align_s.spec_align_down.)))",
+      "files": {
+        "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2": 1,
+        "tspec__math__align_s.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.align_s.spec_align_up.)) (fuel_bool_default (fuel%verismo!tspec.math.align_s.spec_align_up.)))",
+      "files": {
+        "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2": 1,
+        "tspec__math__align_s.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.align_s.spec_is_align_up_by_int.)) (fuel_bool_default (fuel%verismo!tspec.math.align_s.spec_is_align_up_by_int.)))",
+      "files": {
+        "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2": 1,
+        "tspec__math__align_s.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.pow_s.spec_pow2_to_bits.)) (fuel_bool_default (fuel%verismo!tspec.math.pow_s.spec_pow2_to_bits.)))",
+      "files": {
+        "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2": 1,
+        "tspec__math__align_s.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.align_s.spec_is_align_down_by_int.)) (fuel_bool_default (fuel%verismo!tspec.math.align_s.spec_is_align_down_by_int.)))",
+      "files": {
+        "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2": 1,
+        "tspec__math__align_s.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.align_s.spec_valid_align.)) (fuel_bool_default (fuel%verismo!tspec.math.align_s.spec_valid_align.)))",
+      "files": {
+        "tspec__math__align_sverismo_tspec.math.align_s.proof_align_down._01.smt2": 1,
+        "tspec__math__align_s.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:1)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:2)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:4)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:8)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:16)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:32)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:64)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:128)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:256)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:512)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:1024)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:2048)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:4096)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:8192)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:16384)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:32768)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:65536)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:131072)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:262144)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:524288)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:1048576)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:2097152)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:4194304)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:8388608)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:16777216)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:33554432)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:67108864)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:134217728)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:268435456)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:536870912)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:1073741824)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:2147483648)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:4294967296)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:8589934592)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:17179869184)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:34359738368)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:68719476736)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:137438953472)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:274877906944)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:549755813888)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:1099511627776)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:2199023255552)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:4398046511104)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:8796093022208)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:17592186044416)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:35184372088832)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:70368744177664)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:140737488355328)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:281474976710656)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:562949953421312)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:1125899906842624)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:2251799813685248)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:4503599627370496)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:9007199254740992)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:18014398509481984)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:36028797018963968)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:72057594037927936)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:144115188075855872)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:288230376151711744)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:576460752303423488)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:1152921504606846976)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:2305843009213693952)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (%I (I (b!))) (literal:arith:4611686018427387904)))",
+      "files": {
+        "tspec__math__bits_p.8.smt2": 1,
+        "tspec__math__bits_p.9.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:1)) (uInv (literal:arith:64) (literal:arith:1))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:2)) (uInv (literal:arith:64) (literal:arith:2))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:2)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:3)) (uInv (literal:arith:64) (literal:arith:3))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:3)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:4)) (uInv (literal:arith:64) (literal:arith:4))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:4)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:5)) (uInv (literal:arith:64) (literal:arith:5))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:5)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:6)) (uInv (literal:arith:64) (literal:arith:6))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:6)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:7)) (uInv (literal:arith:64) (literal:arith:7))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:7)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:8)) (uInv (literal:arith:64) (literal:arith:8))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:8)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:9)) (uInv (literal:arith:64) (literal:arith:9))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:9)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:10)) (uInv (literal:arith:64) (literal:arith:10))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:10)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:11)) (uInv (literal:arith:64) (literal:arith:11))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:11)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:12)) (uInv (literal:arith:64) (literal:arith:12))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:12)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:13)) (uInv (literal:arith:64) (literal:arith:13))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:13)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:14)) (uInv (literal:arith:64) (literal:arith:14))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:14)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:15)) (uInv (literal:arith:64) (literal:arith:15))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:15)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:16)) (uInv (literal:arith:64) (literal:arith:16))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:16)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:17)) (uInv (literal:arith:64) (literal:arith:17))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:17)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:18)) (uInv (literal:arith:64) (literal:arith:18))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:18)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:19)) (uInv (literal:arith:64) (literal:arith:19))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:19)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:20)) (uInv (literal:arith:64) (literal:arith:20))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:20)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:21)) (uInv (literal:arith:64) (literal:arith:21))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:21)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:22)) (uInv (literal:arith:64) (literal:arith:22))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:22)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:23)) (uInv (literal:arith:64) (literal:arith:23))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:23)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:24)) (uInv (literal:arith:64) (literal:arith:24))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:24)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:25)) (uInv (literal:arith:64) (literal:arith:25))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:25)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:26)) (uInv (literal:arith:64) (literal:arith:26))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:26)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:27)) (uInv (literal:arith:64) (literal:arith:27))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:27)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:28)) (uInv (literal:arith:64) (literal:arith:28))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:28)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:29)) (uInv (literal:arith:64) (literal:arith:29))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:29)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:30)) (uInv (literal:arith:64) (literal:arith:30))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:30)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:31)) (uInv (literal:arith:64) (literal:arith:31))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:31)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:32)) (uInv (literal:arith:64) (literal:arith:32))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:32)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:33)) (uInv (literal:arith:64) (literal:arith:33))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:33)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:34)) (uInv (literal:arith:64) (literal:arith:34))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:34)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:35)) (uInv (literal:arith:64) (literal:arith:35))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:35)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:36)) (uInv (literal:arith:64) (literal:arith:36))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:36)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:37)) (uInv (literal:arith:64) (literal:arith:37))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:37)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:38)) (uInv (literal:arith:64) (literal:arith:38))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:38)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:39)) (uInv (literal:arith:64) (literal:arith:39))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:39)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:40)) (uInv (literal:arith:64) (literal:arith:40))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:40)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:41)) (uInv (literal:arith:64) (literal:arith:41))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:41)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:42)) (uInv (literal:arith:64) (literal:arith:42))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:42)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:43)) (uInv (literal:arith:64) (literal:arith:43))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:43)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:44)) (uInv (literal:arith:64) (literal:arith:44))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:44)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:45)) (uInv (literal:arith:64) (literal:arith:45))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:45)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:46)) (uInv (literal:arith:64) (literal:arith:46))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:46)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:47)) (uInv (literal:arith:64) (literal:arith:47))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:47)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:48)) (uInv (literal:arith:64) (literal:arith:48))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:48)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:49)) (uInv (literal:arith:64) (literal:arith:49))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:49)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:50)) (uInv (literal:arith:64) (literal:arith:50))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:50)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:51)) (uInv (literal:arith:64) (literal:arith:51))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:51)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:52)) (uInv (literal:arith:64) (literal:arith:52))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:52)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:53)) (uInv (literal:arith:64) (literal:arith:53))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:53)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:54)) (uInv (literal:arith:64) (literal:arith:54))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:54)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:55)) (uInv (literal:arith:64) (literal:arith:55))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:55)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:56)) (uInv (literal:arith:64) (literal:arith:56))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:56)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:57)) (uInv (literal:arith:64) (literal:arith:57))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:57)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:58)) (uInv (literal:arith:64) (literal:arith:58))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:58)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:59)) (uInv (literal:arith:64) (literal:arith:59))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:59)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:60)) (uInv (literal:arith:64) (literal:arith:60))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:60)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:61)) (uInv (literal:arith:64) (literal:arith:61))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:61)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(not (= (<= (uHi (literal:arith:64)) (literal:arith:62)) (uInv (literal:arith:64) (literal:arith:62))))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:62)) (UINT (literal:arith:64)))",
+      "files": {
+        "tspec__math__align_s.5.smt2": 1,
+        "tspec__math__integer.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u8_to_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u8_to_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u16_to_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u16_to_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u32_to_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u32_to_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u64_to_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u64_to_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.usize_to_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.usize_to_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.bool_to_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.bool_to_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.char_to_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.char_to_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.ghost_to_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.ghost_to_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u128_to_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u128_to_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.bool_from_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.bool_from_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u8_from_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u8_from_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u16_from_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u16_from_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u32_from_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u32_from_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u64_from_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u64_from_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.u128_from_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.u128_from_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.stream.basic.usize_from_stream.)) (fuel_bool_default (fuel%verismo!tspec.stream.basic.usize_from_stream.)))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(has_type (I (literal:arith:1)) (NAT))",
+      "files": {
+        "tspec__stream__basic.1.smt2": 1,
+        "tspec__stream__basic.2.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.cond_bound.is_upper_bound_satisfy_cond.)) (fuel_bool_default (fuel%verismo!tspec.math.cond_bound.is_upper_bound_satisfy_cond.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.has_bit_closure.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.has_bit_closure.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.has_bits_until.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.has_bits_until.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.nbits_mask.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.nbits_mask.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.is_highest_bit.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.is_highest_bit.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.spec_fill_ones_exe.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.spec_fill_ones_exe.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.spec_prev_power_of_two_exe.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.spec_prev_power_of_two_exe.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.spec_next_power_of_two_exe.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.spec_next_power_of_two_exe.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.spec_highest_bit.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.spec_highest_bit.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.spec_prev_power_of_two.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.spec_prev_power_of_two.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.spec_next_power_of_two.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.spec_next_power_of_two.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.spec_is_prev_power_of_two.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.spec_is_prev_power_of_two.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.spec_is_next_power_of_two.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.spec_is_next_power_of_two.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer._fill_ones.)) (fuel_bool_default (fuel%verismo!tspec.math.integer._fill_ones.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.math.integer.fill_ones.)) (fuel_bool_default (fuel%verismo!tspec.math.integer.fill_ones.)))",
+      "files": {
+        "tspec__math__integer.2.smt2": 1,
+        "tspec__math__integer.8.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!set.impl&%0.subset_of.)) (fuel_bool_default (fuel%vstd!set.impl&%0.subset_of.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!set.impl&%0.disjoint.)) (fuel_bool_default (fuel%vstd!set.impl&%0.disjoint.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!set_lib.impl&%0.is_empty.)) (fuel_bool_default (fuel%vstd!set_lib.impl&%0.is_empty.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.setlib.set_op.)) (fuel_bool_default (fuel%verismo!tspec.setlib.set_op.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.setlib.uop_to_bop.)) (fuel_bool_default (fuel%verismo!tspec.setlib.uop_to_bop.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.setlib.convert_set.)) (fuel_bool_default (fuel%verismo!tspec.setlib.convert_set.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.setlib.set_uop.)) (fuel_bool_default (fuel%verismo!tspec.setlib.set_uop.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.setlib.set_op1.)) (fuel_bool_default (fuel%verismo!tspec.setlib.set_op1.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.setlib.set_bop_recursive.)) (fuel_bool_default (fuel%verismo!tspec.setlib.set_bop_recursive.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.setlib.exchange_spec_fn.)) (fuel_bool_default (fuel%verismo!tspec.setlib.exchange_spec_fn.)))",
+      "files": {
+        "tspec__setlib.12.smt2": 1,
+        "tspec__setlib.11.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!std_specs.option.impl&%0.is_None.)) (fuel_bool_default (fuel%vstd!std_specs.option.impl&%0.is_None.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%vstd!std_specs.option.impl&%0.is_Some.)) (fuel_bool_default (fuel%vstd!std_specs.option.impl&%0.is_Some.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.entities.impl&%6.spec_from_int.)) (fuel_bool_default (fuel%verismo!arch.entities.impl&%6.spec_from_int.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.entities.impl&%4.as_int.)) (fuel_bool_default (fuel%verismo!arch.entities.impl&%4.as_int.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!tspec.integer.impl&%1.spec_sub.)) (fuel_bool_default (fuel%verismo!tspec.integer.impl&%1.spec_sub.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%8.from_range.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%8.from_range.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%2.null.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%2.null.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.entities.impl&%4.from_int.)) (fuel_bool_default (fuel%verismo!arch.entities.impl&%4.from_int.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.rmp.perm_s.impl&%1.from_int.)) (fuel_bool_default (fuel%verismo!arch.rmp.perm_s.impl&%1.from_int.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.addr_s.page.impl&%3.is_valid.)) (fuel_bool_default (fuel%verismo!arch.addr_s.page.impl&%3.is_valid.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.memmap_s.impl&%0.spec_index.)) (fuel_bool_default (fuel%verismo!arch.pgtable.memmap_s.impl&%0.spec_index.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%1.is_present.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%1.is_present.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.entry_s.impl&%1.spec_translate_page.)) (fuel_bool_default (fuel%verismo!arch.pgtable.entry_s.impl&%1.spec_translate_page.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.memmap_s.impl&%0.translate.)) (fuel_bool_default (fuel%verismo!arch.pgtable.memmap_s.impl&%0.translate.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    },
+    {
+      "expression": "(= (fuel_bool (fuel%verismo!arch.pgtable.memmap_s.impl&%0.is_valid.)) (fuel_bool_default (fuel%verismo!arch.pgtable.memmap_s.impl&%0.is_valid.)))",
+      "files": {
+        "arch__pgtable__memmap_p.3.smt2": 1,
+        "arch__pgtable__memmap_p.5.smt2": 1
+      },
+      "events": 2
+    }
+  ]
+}
