@@ -1,0 +1,5 @@
+# Release review
+
+Six experiments (001, 002, 003, 005, 006, 017) were rerun in a separate scratch directory using the original scripts and external inputs. Original measurements are unchanged. The synthetic speedups were 24.39x and 2.32x. The assertion and declaration reductions reproduced exactly, as did the lurking-axiom statuses. These are same-environment reruns, not independent third-party replication. Remaining experiments have not been rerun in this review.
+
+The release package excludes raw conversations, third-party source archives, benchmark inputs and raw traces. A text scan for common credential patterns, personal email addresses, private paths and employer references found no obvious sensitive material. This is not a guarantee of absence. Derived benchmark results retain public benchmark identifiers and expressions; cite the dataset (CC BY 4.0, Amar Shah, https://zenodo.org/records/16740866). MIT is approved for original contributions; see THIRD_PARTY.md for external material.
