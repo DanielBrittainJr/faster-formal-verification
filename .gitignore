@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+*.smt2
+*.tar.zst
+.env
+target/
